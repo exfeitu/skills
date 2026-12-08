@@ -7,6 +7,7 @@
 | Skill | 用途 | 链接 |
 | --- | --- | --- |
 | adaptive-ui | 自适应界面设计、前端实现与视觉验收 | [查看规范](skills/adaptive-ui/SKILL.md) · [Raw](https://raw.githubusercontent.com/exfeitu/skills/main/skills/adaptive-ui/SKILL.md) |
+| timeline-ui | 连续缩放时间轴、热力密度带与短条气泡展开规范 | [查看规范](skills/timeline-ui/SKILL.md) · [Raw](https://raw.githubusercontent.com/exfeitu/skills/main/skills/timeline-ui/SKILL.md) |
 
 ## 使用方式
 
