@@ -1,6 +1,0 @@
-interface:
-  display_name: "Adaptive UI"
-  short_description: "高功能密度、低视觉噪声的自适应 UI 设计"
-  default_prompt: "使用 Adaptive UI 设计或改进界面，并验证实际视觉与交互效果。"
-policy:
-  allow_implicit_invocation: true
